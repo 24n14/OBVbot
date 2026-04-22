@@ -19,12 +19,7 @@
 Скопируйте и вставьте в консоль по очереди
 1. `sudo apt remove $(dpkg --get-selections docker.io docker-compose docker-compose-v2 docker-doc podman-docker containerd runc | cut -f1)`
 2. `sudo apt-get update`
-3. `sudo apt-get install \
-apt-transport-https \
-ca-certificates \
-curl \
-gnupg-agent \
-software-properties-common`
+3. `sudo apt-get install \ apt-transport-https \ ca-certificates \ curl \ gnupg-agent \ software-properties-common`
 4. `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
 5. `sudo apt-key fingerprint 0EBFCD88`
 6. `sudo add-apt-repository \
